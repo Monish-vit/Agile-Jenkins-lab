@@ -21,5 +21,11 @@ pipeline {
                 echo 'Deploying automatically via Jenkinsfile!'
             }
         }
+        stage('Feedback'){
+            steps{
+                echo 'Agile Cycle complete: Gathering feedback from users...'
+                echo 'Cleaning up workspace...'
+            }
+        }
     }
 }
