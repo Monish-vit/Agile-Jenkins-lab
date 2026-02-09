@@ -14,6 +14,7 @@ pipeline {
         stage('Test') {
             steps {
                 echo 'Running Tests from Repository...'
+                echo 'Line added to test'
             }
         }
         stage('Deploy') {
